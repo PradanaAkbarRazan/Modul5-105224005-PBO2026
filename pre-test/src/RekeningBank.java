@@ -36,20 +36,20 @@ public class RekeningBank {
         System.out.println(" Sistem Bank \n");
 
 
-        RekeningBank akunBudi = new RekeningBank("987654321", 500000);
-        akunBudi.tampilkanInfo();
+        RekeningBank akunPradana = new RekeningBank("987654321", 500000);
+        akunPradana.tampilkanInfo();
 
       
         System.out.println("\nUpdate saldo menjadi Rp 750.000...");
-        akunBudi.setSaldo(750000);
-        System.out.println("Saldo sekarang: " + akunBudi.getSaldo());
+        akunPradana.setSaldo(750000);
+        System.out.println("Saldo sekarang: " + akunPradana.getSaldo());
 
        
         System.out.println("\nUpdate saldo menjadi Rp -100.000...");
-        akunBudi.setSaldo(-100000); 
+        akunPradana.setSaldo(-100000); 
 
        
-        System.out.println("Saldo akhir tetap aman di: " + akunBudi.getSaldo());
+        System.out.println("Saldo akhir tetap aman di: " + akunPradana.getSaldo());
         System.out.println("\n Selesai ");
     }
 }
